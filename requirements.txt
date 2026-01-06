@@ -1,0 +1,4 @@
+## No external dependencies required for this simple NLP demo.
+## The project uses only the Python standard library.
+
+

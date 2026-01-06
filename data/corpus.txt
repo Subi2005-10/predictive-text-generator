@@ -1,0 +1,18 @@
+This is a simple sample corpus for the predictive text generator.
+You can replace this text with your own domain-specific sentences.
+
+Hello how are you doing today
+Hello how can I help you today
+I would like to book a ticket
+I would like to order some food
+Thank you for your message
+Thank you very much for your help
+Please let me know if you have any questions
+I am looking forward to hearing from you
+What are your plans for today
+What is your favourite programming language
+Machine learning can be used for predictive text generation
+Natural language processing is fun to learn
+This project demonstrates a simple Markov chain model
+
+
