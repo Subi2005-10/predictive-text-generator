@@ -1,4 +1,5 @@
 ## Predictive Text Generator (N-gram / Markov Model)
+https://predictive-text-generator-dikf7zyfg9exzegiwg6of2.streamlit.app/
 
 This is a simple **predictive text generator** implemented in Python. It suggests
 the next word based on previously typed words using an n-gram / Markov-style model.
@@ -37,5 +38,6 @@ python app.py
 - `predictive/model.py` – N-gram model implementation
 - `data/corpus.txt` – Sample training corpus
 - `data/custom_phrases.json` – (Created at runtime) Stores user-added sentences
+
 
 
